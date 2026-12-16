@@ -1,1 +1,1 @@
-print("Welcome to vvce")
+print("Welcome to vvce college")
